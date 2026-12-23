@@ -229,6 +229,7 @@ A curated collection of essential resources, tools, and references for Security 
 - [How to Get Email Headers](https://mxtoolbox.com/Public/Content/EmailHeaders/)
 - [Email Header Analyzer](https://mxtoolbox.com/EmailHeaders.aspx)
 - [E-Mail Header Analyzer](https://www.gaijin.at/en/tools/e-mail-header-analyzer)
+- [Phishing Email Checker](https://secure-os.org/phishing-email-checker/)
 - [DMARC tester](https://dmarc-tester.com/)
 - [Learn and Test DMARC](https://www.dmarctester.com/)
 - [Free email address verification tool](https://tools.emailhippo.com/)
