@@ -411,6 +411,7 @@ A curated collection of essential resources, tools, and references for Security 
 - [VirusShare](https://virusshare.com/)
 - [abuse.ch](https://abuse.ch/)
 - [URLVoid](https://www.urlvoid.com/)
+- [Scanify](https://scanify.to/)
 - [IP Void](https://www.ipvoid.com/)
 - [Palo Alto URL Filter](https://urlfiltering.paloaltonetworks.com/)
 - [Symantec Filter](https://sitereview.bluecoat.com/#/)
